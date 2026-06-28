@@ -6,7 +6,7 @@ briefing in Markdown — with the agent critiquing and refining its own draft be
 it hands the briefing over.
 
 Built with the [Anthropic SDK](https://github.com/anthropics/anthropic-sdk-python)
-while working through Andrew Ng's *Agentic AI* course on DeepLearning.AI. It applies
+while working through Andrew Ng's *Agentic AI* course on [DeepLearning.ai](https://www.deeplearning.ai/). It applies
 the three core patterns from that course — **tool use**, **writing**, and
 **reflection** — to a real problem I run into in my own work: staying current on a
 field that moves quickly.
@@ -131,6 +131,6 @@ print(result.sources)         # structured list of retrieved sources
 
 ## Acknowledgements
 
-The agentic patterns here come from Andrew Ng's *Agentic AI* course on [DeepLearning](https://www.deeplearning.ai/).
+The agentic patterns here come from Andrew Ng's *Agentic AI* course on [DeepLearning.ai](https://www.deeplearning.ai/).
 The course labs use the OpenAI API and `aisuite`; this project reimplements the same
 ideas on the Anthropic SDK and points them at a domain I actually work in.
