@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Generated briefings (keep the curated example)
+/briefing*.md
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
