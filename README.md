@@ -19,7 +19,7 @@ field that moves quickly.
 
 ## What it does
 
-Given a topic such as `"object-centric process mining"`, the scout:
+Given a topic such as `"conformance checking in process mining"`, the scout:
 
 1. **Researches** it — Claude decides when and how to query arXiv and the web, running
    several focused searches and gathering real source material.
