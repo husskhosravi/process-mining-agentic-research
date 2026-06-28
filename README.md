@@ -79,8 +79,8 @@ process-mining-literature-scout/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/process-mining-literature-scout.git
-cd process-mining-literature-scout
+git clone https://github.com/husskhosravi/process-mining-agentic-research.git
+cd process-mining-agentic-research
 
 python -m venv .venv && source .venv/bin/activate   # optional but recommended
 pip install -r requirements.txt
