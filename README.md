@@ -131,6 +131,6 @@ print(result.sources)         # structured list of retrieved sources
 
 ## Acknowledgements
 
-The agentic patterns here come from Andrew Ng's *Agentic AI* course on DeepLearning.AI.
+The agentic patterns here come from Andrew Ng's *Agentic AI* course on [DeepLearning](https://www.deeplearning.ai/).
 The course labs use the OpenAI API and `aisuite`; this project reimplements the same
 ideas on the Anthropic SDK and points them at a domain I actually work in.
