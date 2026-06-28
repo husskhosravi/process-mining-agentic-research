@@ -1,0 +1,4 @@
+anthropic>=0.40
+arxiv>=2.1
+tavily-python>=0.5
+python-dotenv>=1.0
